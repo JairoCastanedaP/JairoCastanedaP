@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jairo%20Casta%C3%B1eda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Tech%20Lead%20%C2%B7%20Java%20Backend%20Developer&descSize=20&descAlignY=58" alt="Jairo Castañeda — Tech Lead · Java Backend Developer" width="100%">
 
 <a href="https://github.com/JairoCastanedaP">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Tech+Lead+%C2%B7+5%2B+years+in+banking+%26+IT;Java+21%2F25+%C2%B7+Spring+Boot+%C2%B7+REST+APIs;Layered%2C+Hexagonal+%26+Clean+Architecture;Microservices+%C2%B7+Docker+%C2%B7+CI%2FCD+with+Jenkins;Clean+code%2C+tests+and+great+docs" alt="Typing summary">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Tech+Lead+%C2%B7+5%2B+years+in+banking+%26+IT;80%2B+projects+migrated+from+Java+8+to+21;Java+21%2F25+%C2%B7+Spring+Boot+%C2%B7+REST+APIs;Layered%2C+Hexagonal+%26+Clean+Architecture;Microservices+%C2%B7+Docker+%C2%B7+CI%2FCD+with+Jenkins;Clean+code%2C+tests+and+great+docs" alt="Typing summary">
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairoalejandrocastaneda/)
@@ -23,6 +23,7 @@ development, delivery and support — and I turn business rules into reliable ba
 I care about the things that make software last: **tests, architecture rules, CI/CD and clear documentation**.
 
 - 🏦 Led key projects in the **core banking migration at Banco Popular**, critical to its financial operations.
+- ☕ In 2026, took part in migrating **80+ Java projects from Java 8 to Java 21**, covering both **source code and infrastructure**.
 - ⚡ Introduced **CI/CD with Jenkins** and DevOps tooling that cut build, secure-code validation and deployment times by **70%**.
 - 🔭 Currently building a **loan origination system** with hexagonal architecture (Java 25 · Spring Boot 4).
 - 🎯 Preparing the **Oracle Certified Professional: Java SE 21 Developer (1Z0-830)** exam.
@@ -38,6 +39,7 @@ I care about the things that make software last: **tests, architecture rules, CI
 - Define technical requirements, orchestration, flows, architecture and business logic for **core banking** components.
 - Design, manage and coordinate in-house and outsourced software development; plan and estimate work with software factories.
 - Build and support **REST APIs with Java, Spring Boot, Maven and Oracle DB**.
+- **2026:** migration of **80+ Java projects from Java 8 to Java 21** — source code upgrades and infrastructure changes.
 - Implemented **CI/CD with Jenkins** and the bank's DevOps tools: **−70%** in build, validation and deployment times.
 - Expert-level support for production incidents.
 

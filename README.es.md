@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jairo%20Casta%C3%B1eda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=L%C3%ADder%20T%C3%A9cnico%20%C2%B7%20Desarrollador%20Backend%20Java&descSize=20&descAlignY=58" alt="Jairo Castañeda — Líder Técnico · Desarrollador Backend Java" width="100%">
 
 <a href="https://github.com/JairoCastanedaP">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=L%C3%ADder+t%C3%A9cnico+%C2%B7+5%2B+a%C3%B1os+en+banca+y+TI;Java+21%2F25+%C2%B7+Spring+Boot+%C2%B7+APIs+REST;Arquitectura+en+capas%2C+hexagonal+y+limpia;Microservicios+%C2%B7+Docker+%C2%B7+CI%2FCD+con+Jenkins;C%C3%B3digo+limpio%2C+pruebas+y+buena+documentaci%C3%B3n" alt="Resumen animado">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=L%C3%ADder+t%C3%A9cnico+%C2%B7+5%2B+a%C3%B1os+en+banca+y+TI;%2B80+proyectos+migrados+de+Java+8+a+21;Java+21%2F25+%C2%B7+Spring+Boot+%C2%B7+APIs+REST;Arquitectura+en+capas%2C+hexagonal+y+limpia;Microservicios+%C2%B7+Docker+%C2%B7+CI%2FCD+con+Jenkins;C%C3%B3digo+limpio%2C+pruebas+y+buena+documentaci%C3%B3n" alt="Resumen animado">
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairoalejandrocastaneda/)
@@ -23,6 +23,7 @@ desarrollo, entrega y soporte— y convierto la lógica de negocio en componente
 Me importa lo que hace que el software perdure: **pruebas, reglas de arquitectura, CI/CD y documentación clara**.
 
 - 🏦 Lideré proyectos clave en la **migración del core bancario del Banco Popular**, vitales para su operación financiera.
+- ☕ En 2026 participé en la migración de **más de 80 proyectos de Java 8 a Java 21**, tanto en **código fuente como en infraestructura**.
 - ⚡ Implementé **CI/CD con Jenkins** y herramientas DevOps que redujeron en un **70 %** los tiempos de compilación, validación de código seguro y despliegue.
 - 🔭 Actualmente construyo un **sistema de originación de créditos** con arquitectura hexagonal (Java 25 · Spring Boot 4).
 - 🎯 Me preparo para la certificación **Oracle Certified Professional: Java SE 21 Developer (1Z0-830)**.
@@ -38,6 +39,7 @@ Me importa lo que hace que el software perdure: **pruebas, reglas de arquitectur
 - Levantamiento de requerimientos técnicos del **core bancario**: orquestación, flujos, arquitectura y lógica de negocio.
 - Diseño, gestión y coordinación de desarrollos in house y con fábricas de software; planeación y estimación de trabajo.
 - Desarrollo y soporte de **APIs REST con Java, Spring Boot, Maven y Oracle DB**.
+- **2026:** migración de **más de 80 proyectos de Java 8 a Java 21**: actualización del código fuente y cambios de infraestructura.
 - Implementación de **CI/CD con Jenkins** y herramientas DevOps del banco: **−70 %** en tiempos de compilación, validación y despliegue.
 - Soporte experto a incidentes de producción.
 

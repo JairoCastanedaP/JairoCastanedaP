@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jairo%20Casta%C3%B1eda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Backend%20Java&descSize=20&descAlignY=58" alt="Jairo Castañeda — Desarrollador Backend Java" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jairo%20Casta%C3%B1eda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=L%C3%ADder%20T%C3%A9cnico%20%C2%B7%20Desarrollador%20Backend%20Java&descSize=20&descAlignY=58" alt="Jairo Castañeda — Líder Técnico · Desarrollador Backend Java" width="100%">
 
 <a href="https://github.com/JairoCastanedaP">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Java+21%2F25+%C2%B7+Spring+Boot+%C2%B7+APIs+REST;Arquitectura+en+capas%2C+hexagonal+y+limpia;Microservicios+%C2%B7+Docker+%C2%B7+CI%2FCD+con+Jenkins;C%C3%B3digo+limpio%2C+pruebas+y+buena+documentaci%C3%B3n" alt="Resumen animado">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=L%C3%ADder+t%C3%A9cnico+%C2%B7+5%2B+a%C3%B1os+en+banca+y+TI;Java+21%2F25+%C2%B7+Spring+Boot+%C2%B7+APIs+REST;Arquitectura+en+capas%2C+hexagonal+y+limpia;Microservicios+%C2%B7+Docker+%C2%B7+CI%2FCD+con+Jenkins;C%C3%B3digo+limpio%2C+pruebas+y+buena+documentaci%C3%B3n" alt="Resumen animado">
 </a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![Correo](https://img.shields.io/badge/Correo-Escr%C3%ADbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Hoja de vida](https://img.shields.io/badge/Hoja%20de%20vida-Descargar-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white)](YOUR_CV_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairoalejandrocastaneda/)
+[![Correo](https://img.shields.io/badge/Correo-Escr%C3%ADbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jairoalejandroc1@gmail.com)
 
 [English](README.md) · **Español**
 
@@ -18,15 +17,36 @@
 
 ## 👋 Sobre mí
 
-Soy **Ingeniero de Sistemas y Computación** (UPTC, Colombia) enfocado en **desarrollo backend con Java**.
-Diseño y construyo APIs REST con **Spring Boot**, aplicando **arquitectura en capas, hexagonal y limpia**,
-y me importa lo que hace que el software perdure: **pruebas, reglas de arquitectura, CI/CD y documentación clara**.
+Soy **Líder Técnico y Desarrollador Backend Java** con **más de 5 años de experiencia** en el sector TI,
+actualmente en la **banca**. Lidero proyectos en todo su ciclo de vida —requerimientos, arquitectura, orquestación,
+desarrollo, entrega y soporte— y convierto la lógica de negocio en componentes backend confiables.
+Me importa lo que hace que el software perdure: **pruebas, reglas de arquitectura, CI/CD y documentación clara**.
 
+- 🏦 Lideré proyectos clave en la **migración del core bancario del Banco Popular**, vitales para su operación financiera.
+- ⚡ Implementé **CI/CD con Jenkins** y herramientas DevOps que redujeron en un **70 %** los tiempos de compilación, validación de código seguro y despliegue.
 - 🔭 Actualmente construyo un **sistema de originación de créditos** con arquitectura hexagonal (Java 25 · Spring Boot 4).
 - 🎯 Me preparo para la certificación **Oracle Certified Professional: Java SE 21 Developer (1Z0-830)**.
 - 🏅 Obtuve un **certificado de excelencia académica** por un proyecto Spring Boot desarrollado con IA y CI/CD completo.
 - 🌎 Practico inglés todos los días; incluso construí [mi propia plataforma](https://daily-dev-guides.pages.dev) para hacerlo.
-- 📍 YOUR_CITY, Colombia · Disponible para trabajo **remoto** y presencial.
+- 📍 Sogamoso, Boyacá, Colombia · Trabajo híbrido y remoto.
+
+---
+
+## 💼 Experiencia
+
+**Profesional de Desarrollo de Cartera (Líder Técnico y Desarrollador)** · [Banco Popular S.A.](https://www.bancopopular.com.co) · *jul. 2022 – actualidad* · Bogotá (híbrido)
+- Levantamiento de requerimientos técnicos del **core bancario**: orquestación, flujos, arquitectura y lógica de negocio.
+- Diseño, gestión y coordinación de desarrollos in house y con fábricas de software; planeación y estimación de trabajo.
+- Desarrollo y soporte de **APIs REST con Java, Spring Boot, Maven y Oracle DB**.
+- Implementación de **CI/CD con Jenkins** y herramientas DevOps del banco: **−70 %** en tiempos de compilación, validación y despliegue.
+- Soporte experto a incidentes de producción.
+
+**Analista Desarrollador** · Interfaces y Soluciones S.A.S. *(solution partner de Siesa)* · *abr. 2021 – jul. 2022* · Medellín (híbrido)
+- **APIs en C# (.NET)** que extraen información del ERP para reportería, **procesos batch** a la medida e integración de sistemas.
+- Diseño y modelado de bases de datos a la medida; levantamiento de requisitos directamente con los clientes.
+
+**Ingeniero de Proyectos** · Grupo ACI *(solution partner de Siemens)* · *jun. 2020 – ene. 2021* · Bogotá (remoto)
+- Objetos de **cálculo de KPI en tiempo real** para máquinas de producción; soporte de bases de datos, backend y frontend.
 
 ---
 
@@ -178,14 +198,20 @@ y el catálogo DIVIPOLA del DANE (1.122 municipios).
 | | Programa | Entidad |
 |:-:|---|---|
 | 🏅 | AI-Assisted Software Development with Java — **Certificado de Excelencia** | Galaxy Training |
+| ☁️ | Oracle Cloud Infrastructure 2024 | Oracle |
 | ☕ | Oracle Certified Professional: Java SE 21 Developer (1Z0-830) — *en progreso* | Oracle |
+| ♾️ | DevOps Professional Practitioner | American Professional Bureau |
+| 🔐 | ISO 27001 Fundamentals | American Professional Bureau |
+| 🔄 | Scrum Foundation | CertiProf |
 | 🏛️ | Hexagonal Architecture with Java & Spring | Galaxy Training |
 | 🧱 | Layered Architecture with Java & Spring Boot | Galaxy Training |
 | ☕ | Java Core & Features | Galaxy Training |
-| 🧩 | Arquitectura de Microservicios | YOUR_PROVIDER |
+| 🧩 | Microservice Architectures · Building HTTP APIs with Spring | Coursera — Vanderbilt University |
+| ☁️ | Architecting Solutions on AWS · Migrating to the AWS Cloud · AWS Cloud Technical Essentials | Coursera — AWS |
 | 🍃 | APIs REST desde cero con Java y Spring Boot (24,5 h) | Udemy |
 | 🧾 | Sistemas en C# .NET: 4 capas con SQL Server (12,5 h) | Udemy |
-| 🎓 | Ingeniería de Sistemas y Computación | UPTC — Universidad Pedagógica y Tecnológica de Colombia |
+| 🎓 | Especialización en Bases de Datos (2023) | UPTC — Universidad Pedagógica y Tecnológica de Colombia |
+| 🎓 | Ingeniería de Sistemas y Computación (2021) | UPTC — Universidad Pedagógica y Tecnológica de Colombia |
 
 ---
 
@@ -215,11 +241,11 @@ y el catálogo DIVIPOLA del DANE (1.122 municipios).
 
 ### 🤝 Trabajemos juntos
 
-Busco un rol como **Desarrollador Backend Java** donde pueda construir sistemas confiables y bien diseñados.<br>
+Abierto a oportunidades como **Líder Técnico** o **Desarrollador Backend Java Senior** para construir sistemas confiables y bien diseñados.<br>
 Escríbeme; normalmente respondo en menos de 24 horas.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![Correo](https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairoalejandrocastaneda/)
+[![Correo](https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jairoalejandroc1@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="">
 

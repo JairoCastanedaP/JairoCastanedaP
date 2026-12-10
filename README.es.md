@@ -135,7 +135,7 @@ integraciones externas con token, jobs programados y procesamiento batch.
 </td>
 <td width="50%" valign="top">
 
-### 📚 [Daily Dev Guides](https://github.com/JairoCastanedaP/daily-dev-guides) · [**En vivo ↗**](https://daily-dev-guides.pages.dev)
+### 📚 [Daily Dev Guides](https://daily-dev-guides.pages.dev) · [**En vivo ↗**](https://daily-dev-guides.pages.dev) · 🔒 *código privado*
 Plataforma de estudio con más de 190 guías de ingeniería (Java, Spring, patrones de diseño, REST) en inglés y español,
 diagramas UML animados y quices. Incluye un **entrenador de inglés** que califica la pronunciación en el navegador (**Whisper**),
 audio con voz neuronal, juegos, rachas y sincronización en la nube con **Supabase**.
@@ -150,7 +150,7 @@ audio con voz neuronal, juegos, rachas y sincronización en la nube con **Supaba
 <tr>
 <td width="50%" valign="top">
 
-### 🗓️ [Paper Planner](https://github.com/JairoCastanedaP/paper-planner) · [**En vivo ↗**](https://paper-planner-amm.pages.dev)
+### 🗓️ [Paper Planner](https://paper-planner-amm.pages.dev) · [**En vivo ↗**](https://paper-planner-amm.pages.dev) · 🔒 *código privado*
 Agenda **PWA** instalable inspirada en el calendario de papel: vistas de día, semana, mes y año, marcador para resaltar,
 hábitos, sprints, festivos de Colombia calculados para cualquier año, exportación a PDF y modo sin conexión.
 Cuentas y sincronización con **Firebase**.
@@ -183,7 +183,7 @@ y el catálogo DIVIPOLA del DANE (1.122 municipios).
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [Sistema Bibliotecario — Academia Boyacense de Historia](https://github.com/JairoCastanedaP/ProjectAcademiaBoyacenseDeHistoria) | Inventario bibliográfico y registro de consultas para una academia real, con reportes en PDF. | Laravel · Vue · MySQL · Docker |
-| [Sitio web SOLGASES](https://github.com/JairoCastanedaP/solgases-front-end) | Sitio estático migrado a Angular con prerenderizado en el build. | Angular 22 · SSG |
+| [Sitio web SOLGASES ↗](https://solgases-front-end.pages.dev) | Sitio de la empresa migrado a Angular con prerenderizado en el build y SEO. *Sitio en vivo · código privado.* | Angular 22 · SSG |
 | [APIs REST con Spring Boot](https://github.com/JairoCastanedaP/curso-api-rest-spring-boot) | 7 proyectos: JPA, HATEOAS, versionado, JWT, PDFs, correos y pruebas unitarias. | Spring Boot 3 · MySQL |
 | [CRUD de tarjetas de crédito](https://github.com/JairoCastanedaP/crud-angular-dotnet-core-sqlserver) | CRUD full stack con cliente Angular y API en ASP.NET Core. | Angular · .NET Core · EF Core · SQL Server |
 | [Sistema de compras y ventas](https://github.com/JairoCastanedaP/sistema-compras-ventas-csharp) | App de escritorio en 4 capas: inventario, ventas, roles, códigos de barras y reportes. | C# · WinForms · SQL Server |

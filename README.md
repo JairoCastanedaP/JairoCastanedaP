@@ -135,7 +135,7 @@ token-secured external integrations, scheduled jobs and batch processing.
 </td>
 <td width="50%" valign="top">
 
-### 📚 [Daily Dev Guides](https://github.com/JairoCastanedaP/daily-dev-guides) · [**Live ↗**](https://daily-dev-guides.pages.dev)
+### 📚 [Daily Dev Guides](https://daily-dev-guides.pages.dev) · [**Live ↗**](https://daily-dev-guides.pages.dev) · 🔒 *private source*
 Learning platform with 190+ engineering guides (Java, Spring, design patterns, REST) in English and Spanish,
 animated UML diagrams and quizzes. Includes an **English trainer** with in-browser speech scoring (**Whisper**),
 neural voice audio, games, streaks and cloud sync with **Supabase**.
@@ -150,7 +150,7 @@ neural voice audio, games, streaks and cloud sync with **Supabase**.
 <tr>
 <td width="50%" valign="top">
 
-### 🗓️ [Paper Planner](https://github.com/JairoCastanedaP/paper-planner) · [**Live ↗**](https://paper-planner-amm.pages.dev)
+### 🗓️ [Paper Planner](https://paper-planner-amm.pages.dev) · [**Live ↗**](https://paper-planner-amm.pages.dev) · 🔒 *private source*
 Installable **PWA** planner inspired by paper calendars: day/week/month/year views, highlighter marker,
 habits, sprints, Colombian holidays computed for any year, PDF export and offline mode.
 Accounts and sync with **Firebase**.
@@ -183,7 +183,7 @@ DANE municipality catalog (1,122 municipalities).
 | Project | Description | Stack |
 |---|---|---|
 | [Library System — Academia Boyacense de Historia](https://github.com/JairoCastanedaP/ProjectAcademiaBoyacenseDeHistoria) | Inventory and visitor-consultation system for a real historical academy, with PDF reports. | Laravel · Vue · MySQL · Docker |
-| [SOLGASES Website](https://github.com/JairoCastanedaP/solgases-front-end) | Static site migrated to Angular with build-time prerendering. | Angular 22 · SSG |
+| [SOLGASES Website ↗](https://solgases-front-end.pages.dev) | Company website migrated to Angular with build-time prerendering and SEO. *Live site · private source.* | Angular 22 · SSG |
 | [REST APIs with Spring Boot](https://github.com/JairoCastanedaP/curso-api-rest-spring-boot) | 7 projects: JPA, HATEOAS, versioning, JWT, PDF generation, email, unit tests. | Spring Boot 3 · MySQL |
 | [Credit Card CRUD](https://github.com/JairoCastanedaP/crud-angular-dotnet-core-sqlserver) | Full-stack CRUD with an Angular client and an ASP.NET Core API. | Angular · .NET Core · EF Core · SQL Server |
 | [Sales & Purchases System](https://github.com/JairoCastanedaP/sistema-compras-ventas-csharp) | 4-layer desktop app: inventory, sales, roles, barcodes and reports. | C# · WinForms · SQL Server |

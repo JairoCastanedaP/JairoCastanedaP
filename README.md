@@ -208,6 +208,7 @@ DANE municipality catalog (1,122 municipalities).
 | 🏛️ | Hexagonal Architecture with Java & Spring | Galaxy Training |
 | 🧱 | Layered Architecture with Java & Spring Boot | Galaxy Training |
 | ☕ | Java Core & Features | Galaxy Training |
+| 🧩 | Microservices Architecture with Spring Boot (32 h · Nov 2026) | Zuncode |
 | 🧩 | Microservice Architectures · Building HTTP APIs with Spring | Coursera — Vanderbilt University |
 | ☁️ | Architecting Solutions on AWS · Migrating to the AWS Cloud · AWS Cloud Technical Essentials | Coursera — AWS |
 | 🍃 | REST APIs from scratch with Java and Spring Boot (24.5 h) | Udemy |

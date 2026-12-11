@@ -208,6 +208,7 @@ y el catálogo DIVIPOLA del DANE (1.122 municipios).
 | 🏛️ | Hexagonal Architecture with Java & Spring | Galaxy Training |
 | 🧱 | Layered Architecture with Java & Spring Boot | Galaxy Training |
 | ☕ | Java Core & Features | Galaxy Training |
+| 🧩 | Arquitectura de Microservicios con Spring Boot (32 h · nov. 2026) | Zuncode |
 | 🧩 | Microservice Architectures · Building HTTP APIs with Spring | Coursera — Vanderbilt University |
 | ☁️ | Architecting Solutions on AWS · Migrating to the AWS Cloud · AWS Cloud Technical Essentials | Coursera — AWS |
 | 🍃 | APIs REST desde cero con Java y Spring Boot (24,5 h) | Udemy |
